@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+
+<html>
+
+    <head>
+        <meta charset="UTF-8">
+
+        <title>Darkmode e Modal</title>
+
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+
+        <input type="checkbox" id="checkbox" onclick="LightMode()">
+
+        <div id="header">
+            <button id="headerbtn"></button>
+
+            <button id="headerbtn"></button>
+
+            <button id="headerbtn"></button>
+
+            <button id="headerbtn"></button>
+
+            <button id="headerbtn"></button>
+
+            <div id="switch">
+                <label for="checkbox">
+                    <div id="switchball"></div>
+                </label>
+            </div>
+        </div>
+
+        <div id="cardgrid">
+            <div id="card" onclick="Modal()"></div>
+
+            <div id="card" onclick="Modal()"></div>
+    
+            <div id="card" onclick="Modal()"></div>
+    
+            <div id="card" onclick="Modal()"></div>
+    
+            <div id="card" onclick="Modal()"></div>
+    
+            <div id="card" onclick="Modal()"></div>
+            
+            <div id="card" onclick="Modal()"></div>
+    
+            <div id="card" onclick="Modal()"></div>
+        </div>
+
+        <div id="modal">
+            <img src="bg,f8f8f8-flat,750x,075,f-pad,750x1000,f8f8f8.jpg" id="apl">
+
+            <div id="grid">
+                <span id="gridnome"></span>
+                <span id="gridendereco"></span>
+                <span id="gridtelefone"></span>
+                <span id="gridcpf"></span>
+                <span id="grididade"></span>
+                <span id="gridrg"></span>
+            </div>
+
+            <div id="form">
+                <input type="text" placeholder="Nome:">
+                <input type="text" placeholder="Endereço:">
+                <input id="telefone" type="text" placeholder="Telefone:" maxlength="16" oninput="masktelefone()">
+                <input id="cpf" type="text" placeholder="CPF:" maxlength="14" oninput="maskcpf()">
+                <input type="text" placeholder="Idade:">
+                <input id="rg" type="text" placeholder="RG:" maxlength="12" oninput="maskrg()">
+                <input type="submit">
+            </div>
+
+            <img src="image-removebg-preview.png" id="bellay" onclick="ModalClose()">
+        </div>
+
+    </body>
+
+</html>
+
+<script src="script.js"></script>
